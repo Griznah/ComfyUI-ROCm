@@ -1,13 +1,13 @@
 models:
   default:
     - name: "Stable Diffusion 1.5"
-      url: "https://huggingface.co/runwayml/stable-diffusion-v1-5/resolve/main/v1-5-pruned-emaonly.safetensors"
+      url: "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/main/v1-5-pruned-emaonly.safetensors"
       path: "checkpoints/v1-5-pruned-emaonly.safetensors"
       min_size: 4000000000
 
   common:
     - name: "Stable Diffusion 1.5"
-      url: "https://huggingface.co/runwayml/stable-diffusion-v1-5/resolve/main/v1-5-pruned-emaonly.safetensors"
+      url: "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/main/v1-5-pruned-emaonly.safetensors"
       path: "checkpoints/v1-5-pruned-emaonly.safetensors"
       min_size: 4000000000
     - name: "SD 1.5 VAE"
