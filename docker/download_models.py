@@ -102,7 +102,7 @@ def main():
     log(f"Model downloader starting (MODEL_DOWNLOAD={model_download})")
     
     # Create model directories
-    for subdir in ['checkpoints', 'clip_vision','controlnet', 'diffision_models', 'embeddings', 'loras', 'test_encoders', 'upscale_models', 'vae']:
+    for subdir in ['checkpoints', 'clip_vision','controlnet', 'diffusion_models', 'embeddings', 'loras', 'test_encoders', 'upscale_models', 'vae']:
         Path(models_base, subdir).mkdir(parents=True, exist_ok=True)
     
     if model_download == 'none':
