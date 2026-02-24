@@ -1,7 +1,7 @@
 # ROCm ComfyUI Dockerfile
 # Based on AMD's official ROCm PyTorch container
 
-FROM rocm/pytorch:rocm7.1.1_ubuntu24.04_py3.12_pytorch_release_2.9.1
+FROM rocm/pytorch:rocm7.2_ubuntu24.04_py3.12_pytorch_release_2
 
 # Set working directory
 WORKDIR /workspace
@@ -18,7 +18,7 @@ RUN apt-get update && apt-get install -y \
 # Clone ComfyUI and checkout pinned version
 RUN git clone https://github.com/comfyanonymous/ComfyUI.git \
   && cd ComfyUI \
-  && git checkout v0.3.76
+  && git checkout v0.14.2
 
 # Set ComfyUI as working directory
 WORKDIR /workspace/ComfyUI
