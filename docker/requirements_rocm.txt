@@ -1,24 +1,24 @@
 # ROCm-compatible requirements.txt for ComfyUI
 # Generated on Fri Jun 27 23:19:36 EDT 2025
-# Base image: rocm/pytorch:rocm7.1.1_ubuntu24.04_py3.12_pytorch_release_2.9.1
+# Base image: rocm/pytorch:rocm7.2_ubuntu24.04_py3.12_pytorch_release_2
 # Each package tested in fresh ROCm container with 300s timeout
 #
 # Version Information:
 # - Python: 3.12.x
 # - PyTorch: 2.9.1
-# - ROCm: 7.1.1
-# - ComfyUI: 30c259c (2025-12-02)
-# - ComfyUI Tag: v0.3.76
-# - ComfyUI Version: 0.3.76
+# - ROCm: 7.2
+# - ComfyUI: 185c61d (2026-02-18)
+# - ComfyUI Tag: v0.14.2
+# - ComfyUI Version: 0.14.2
 # 
 
-comfyui-frontend-package==1.32.10
-comfyui-workflow-templates==0.7.25
-comfyui-embedded-docs==0.3.1
+comfyui-frontend-package==1.39.16
+comfyui-workflow-templates==0.9.3
+comfyui-embedded-docs==0.4.3
 torch
 torchsde
 torchvision
-# 🌙 NIGHTLY: torchaudio (use: pip install --pre torchaudio --index-url https://download.pytorch.org/whl/nightly/rocm7.1)
+torchaudio
 numpy>=1.25.0
 einops
 transformers>=4.50.3
@@ -34,9 +34,14 @@ tqdm
 psutil
 alembic
 SQLAlchemy
+av>=14.2.0
+comfy-kitchen>=0.2.7
+comfy-aimdo>=0.2.0
+requests
 kornia>=0.7.1
 spandrel
-# 📦 ALREADY: soundfile
-av>=14.2.0
 pydantic~=2.0
 pydantic-settings~=2.0
+PyOpenGL
+PyOpenGL-accelerate
+glfw
