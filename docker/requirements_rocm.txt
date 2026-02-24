@@ -1,6 +1,6 @@
 # ROCm-compatible requirements.txt for ComfyUI
 # Generated on Fri Jun 27 23:19:36 EDT 2025
-# Base image: rocm/pytorch:rocm7.2_ubuntu24.04_py3.12_pytorch_release_2
+# Base image: rocm/pytorch:rocm7.2_ubuntu24.04_py3.12_pytorch_release_2.9.1
 # Each package tested in fresh ROCm container with 300s timeout
 #
 # Version Information:

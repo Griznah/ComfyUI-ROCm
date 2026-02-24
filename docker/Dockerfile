@@ -1,7 +1,7 @@
 # ROCm ComfyUI Dockerfile
 # Based on AMD's official ROCm PyTorch container
 
-FROM rocm/pytorch:rocm7.2_ubuntu24.04_py3.12_pytorch_release_2
+FROM rocm/pytorch:rocm7.2_ubuntu24.04_py3.12_pytorch_release_2.9.1
 
 # Set working directory
 WORKDIR /workspace
